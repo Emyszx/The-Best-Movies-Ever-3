@@ -1,0 +1,55 @@
+body{
+background-color: rgb(185, 25, 25);
+}
+h1{
+
+color:rgb(255, 183, 0);
+text-align:center;
+font-size: 60px;
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+color:rgb(255, 255, 255);
+font-size: 30px;
+font-family: 'Times New Roman', Times, serif
+}
+
+#Shrek{
+width: 20%;
+display: block; margin: 0 auto;
+
+
+}
+
+#segredo{
+    width: 20%;
+}
+ h2{
+color: rgb(255, 255, 255);
+font-size: 30px;
+font-family: 'Times New Roman', Times, serif;
+.destaque {
+    color: white;
+    text-shadow: 2px 2px 5px black;
+  }
+  
+ }
+ h3{
+color: rgb(255, 255, 255);
+font-size: 30px;
+font-family: 'Times New Roman', Times, serif;
+
+ }
+ #detona{
+
+    width: 20%;
+ }
+
+ .destaque {
+    font-size: 40px;
+    text-align: center;
+
+    color: rgb(44, 171, 16);
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+  }
+  
